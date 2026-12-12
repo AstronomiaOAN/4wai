@@ -1241,11 +1241,18 @@
 
 .video-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 30px;
-    max-width: 1200px;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1700px;
     margin: 30px auto 0 auto;
-    padding: 0 20px;
+    padding: 0 30px;
+}
+
+@media (max-width: 767px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
 }
 
 .video-grid h3 {
